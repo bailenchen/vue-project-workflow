@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue 文档迁移"
+  short_description: "迁移 Vue 组件 Markdown 文档到新规范"
+  default_prompt: "使用 $migrate-component-doc 将当前 Vue 组件文档迁移到新的 Markdown 规范。"

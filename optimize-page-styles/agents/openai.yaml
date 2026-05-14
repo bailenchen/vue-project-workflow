@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue 页面样式优化"
+  short_description: "优化 Vue 页面样式、token 使用与 class 命名"
+  default_prompt: "使用 $optimize-page-styles 优化当前 Vue 页面或示例页的样式与 class 命名。"

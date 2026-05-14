@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue 主题生成"
+  short_description: "生成 Vue 项目主题 token 并接入样式入口"
+  default_prompt: "使用 $generate-theme 为当前 Vue 项目生成主题 token 文件并接入入口。"

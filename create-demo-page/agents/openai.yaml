@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue Demo 页面"
+  short_description: "创建或重构 Vue 组件 Demo 与示例页面结构"
+  default_prompt: "使用 $create-demo-page 为当前 Vue 组件创建或整理 Demo 示例页面。"

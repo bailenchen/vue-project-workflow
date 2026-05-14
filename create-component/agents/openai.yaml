@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue 组件创建"
+  short_description: "创建 Vue 组件骨架、类型、样式与导出入口标准流程"
+  default_prompt: "使用 $create-component 为当前 Vue 项目创建一个符合已有目录约定的新组件。"

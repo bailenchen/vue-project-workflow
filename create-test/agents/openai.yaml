@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue 组件测试"
+  short_description: "为 Vue 组件创建或补齐单元测试覆盖范围规范流程"
+  default_prompt: "使用 $create-test 为当前 Vue 组件补齐关键单元测试。"

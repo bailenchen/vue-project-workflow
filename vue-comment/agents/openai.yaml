@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue 注释与命名"
+  short_description: "统一 Vue 组件源码注释、命名与类型说明规范流程"
+  default_prompt: "使用 $vue-comment 统一当前 Vue 组件源码中的注释、命名与类型说明。"

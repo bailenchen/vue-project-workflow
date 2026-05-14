@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue 文档一致性校对"
+  short_description: "核对 Vue 组件文档与源码 API 是否一致并修正"
+  default_prompt: "使用 $check-doc-component-consistency 核对当前 Vue 组件文档与源码实现是否一致。"
